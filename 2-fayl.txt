@@ -1,3 +1,4 @@
 2-fayl o'zgarishlari.
 o'zgarish kiritildi.
 yana bitta o'zgarish
+git fetch buyrg'i uchun o'zgarishlar
